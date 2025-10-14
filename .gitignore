@@ -62,3 +62,6 @@ crashlytics-build.properties
 *.mov
 *.avi
 *.objlab02/Packages/*.tgz
+
+
+lab02/Packages/com.ptc.vuforia.engine-11.4.4.tgz
